@@ -47,7 +47,7 @@ After installing, restart the app, open an empty folder and say **"start a Power
 
 You click the browser sign-in prompts; Claude does the rest.
 
-What you may need on the machine, depending on what you build (Claude checks and offers to install these): git, the Power Platform CLI (`pac`), the .NET 10 SDK (canvas apps only), Node.js 18+ and the Azure CLI (flows), and optionally Python for the helper scripts. Windows works through the same steps; PowerShell commands are in the `setup` skill (not yet tested on Windows). Use a dev or sandbox environment.
+The machine needs git, Python, the Power Platform CLI (`pac`), the .NET 10 SDK (canvas apps), Node.js 18+ and the Azure CLI (flows). Claude checks and installs whatever is missing, once, after you approve. Sign-ins happen later and only for what you build. Windows works through the same steps; PowerShell commands are in the `setup` skill (not yet tested on Windows). Use a dev or sandbox environment.
 
 To avoid approval prompts for harmless read-only checks, `project-starter` adds a small allowlist to new projects (`templates/settings.json.template`); anything that writes, signs in, publishes or deletes still asks.
 

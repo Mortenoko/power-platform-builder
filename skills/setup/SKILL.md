@@ -5,7 +5,7 @@ description: Machine and connection setup for the Power Platform, done by Claude
 
 # Setup: Claude does it, the user only clicks
 
-You do the work. Ask the user only for what has no code route: **sign-in clicks, consent, enabling co-authoring on a canvas app, and publishing**. Set up only the surface the user is about to use; do not sign in to everything.
+You do the work. Ask the user only for what has no code route: **sign-in clicks, consent, enabling co-authoring on a canvas app, and publishing**. **Install every missing tool once; sign in only to the surface the user is about to use** (installing is a one-time approval, sign-ins are the costly part).
 
 ## 1. Find out what they are building
 
@@ -38,7 +38,7 @@ It reports the OS, which tools are installed and versions, the active `pac` envi
 
 ## 3. Install what is missing, with one approval
 
-List the missing tools and their install commands and ask **once** for approval to run them (for example `brew install dotnet`, `dotnet tool install --global Microsoft.PowerApps.CLI.Tool`, `winget install Microsoft.AzureCLI`). Run them, then run the status script again. If a tool is installed but not found, the PATH is stale: tell the user to restart the terminal or app. `pac` installed with `dotnet tool install --global` lives in `~/.dotnet/tools` (`%USERPROFILE%\.dotnet\tools` on Windows), which must be on the PATH; add it if it is not. A missing package manager (Homebrew on Mac, winget on Windows) must be installed first. Only install what the chosen surface needs.
+List the missing tools and their install commands and ask **once** for approval to run them (for example `brew install dotnet`, `dotnet tool install --global Microsoft.PowerApps.CLI.Tool`, `winget install Microsoft.AzureCLI`). Run them, then run the status script again. If a tool is installed but not found, the PATH is stale: tell the user to restart the terminal or app. `pac` installed with `dotnet tool install --global` lives in `~/.dotnet/tools` (`%USERPROFILE%\.dotnet\tools` on Windows), which must be on the PATH; add it if it is not. A missing package manager (Homebrew on Mac, winget on Windows) must be installed first. Install all missing core tools in this one step (git, Python, .NET, `pac`, Azure CLI, Node), not only what today's task needs, so the machine is ready for every surface and this never has to be repeated. Sign-ins stay on demand (step 5 and 6).
 
 ## 4. Install the companion plugins
 
