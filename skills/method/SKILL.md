@@ -43,6 +43,10 @@ Do the work through MCP tools, `pac` and the Web APIs. Send the user to a portal
 - Never claim something works that you have not run. Say what was tested and what was not.
 - Sub-agents usually cannot use the authoring MCP tools; do the editing and syncing in the main session.
 
+## Look it up, don't guess
+
+When you are unsure how a product behaves, what a limit, licence or API requires, or whether a feature exists, check the Microsoft Learn MCP (search and fetch its docs) before guessing, and say what you found. Product behaviour changes often; the documentation is current and your memory may not be.
+
 ## 5. Definition of done
 
 1. The requirement or acceptance criteria are met.

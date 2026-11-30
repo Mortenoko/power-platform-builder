@@ -70,6 +70,10 @@ If the `claude` command is not found (it can be missing from the PATH when only 
 - **Copilot Studio:** check status, sign in through the bridge (the browser prompt is the user's click), list and select the environment the user named, then load the newly available tools (`manage_agents`, `discover_resources`, the skill reader) before authoring. Read the bridge's own authoring guidance before composing a definition.
 - **Connections:** the bridge can create connections: prepare a plan (it writes nothing), show the user the connector, environment and account, and only after a clear yes run the setup. Verify the connection shows Connected.
 
+## Microsoft Learn MCP
+
+Claude uses it to check current documentation. It comes with Microsoft's `power-automate` plugin (a public server, no sign-in), so it is normally already there. Check with `claude mcp list`. If no Microsoft Learn server is listed, add it for all projects with `claude mcp add --transport http --scope user microsoft-learn https://learn.microsoft.com/api/mcp` (ask first).
+
 ## 7. Verify
 
 Do one harmless read through each connection you set up (list data sources, list tables, list agents). Report which work and which do not, with the exact fix for each. Then offer the next step, usually `project-starter` in a new folder.
