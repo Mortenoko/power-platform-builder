@@ -6,7 +6,8 @@ A Claude Code plugin with a working method for building **Power Apps, Power Auto
 
 | Skill | Use it for |
 |---|---|
-| `setup` | Install tools, connect the MCP servers, sign in, verify |
+| `start` | The front door: check the machine, choose the environment, start or resume a project |
+| `setup` | Install tools, connect the MCP servers, sign in, verify (used by `start`) |
 | `method` | The shared operating method and approval gates (read first) |
 | `canvas-apps` | Canvas authoring loop, layout, Power Fx and data lessons |
 | `flows` | Flows as code, connection references, testing |
@@ -38,7 +39,13 @@ Restart Claude Code, then ask Claude to run the `setup` skill. To install from a
 
 ## Getting set up
 
-After installing, restart the app and say **"set me up for Power Platform"** (or `/power-platform-builder:setup`). Claude checks your machine, installs missing tools after asking you once, installs any missing companion plugin, and signs in only to what you are about to use. You click the browser sign-in prompts; Claude does the rest.
+After installing, restart the app, open an empty folder and say **"start a Power Platform project"** (or `/power-platform-builder:start`). That is the one prompt to remember, for the first time and every time after:
+
+- **First time on a machine:** Claude checks the machine, installs what is missing after asking you once, and installs any missing companion plugin. It may ask you to restart the app and say `start` again.
+- **New project:** Claude asks which environment to use, confirms the account and environment with you, sets up the project folder there (solution, prefix, `CLAUDE.md`, allowlist) and signs in only to what you are about to build.
+- **Existing project:** open its folder and say `start`. Claude reads `CLAUDE.md`, checks you are in the right environment and offers the ready backlog items.
+
+You click the browser sign-in prompts; Claude does the rest.
 
 What you may need on the machine, depending on what you build (Claude checks and offers to install these): git, the Power Platform CLI (`pac`), the .NET 10 SDK (canvas apps only), Node.js 18+ and the Azure CLI (flows), and optionally Python for the helper scripts. Windows works through the same steps; PowerShell commands are in the `setup` skill (not yet tested on Windows). Use a dev or sandbox environment.
 

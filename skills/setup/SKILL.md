@@ -1,6 +1,6 @@
 ---
 name: setup
-description: Set up Claude to build on the Power Platform, doing as much as possible itself: check the machine, install missing tools (after asking), install companion plugins, sign in only to what the task needs, and verify each connection. Use when someone is new to this, says "set me up", a tool or connection is missing or "not connected", or a session has expired.
+description: Machine and connection setup for the Power Platform, done by Claude itself: check the machine, install missing tools (after asking), install companion plugins, sign in only to what the task needs, and verify each connection. Use when a tool or connection is missing or "not connected", a session has expired, or `start` hands over to it. For starting or resuming a project, use `start` instead.
 ---
 
 # Setup: Claude does it, the user only clicks

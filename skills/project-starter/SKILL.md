@@ -5,6 +5,8 @@ description: Start a new Power Platform project with the standard structure: CLA
 
 # Project starter
 
+Normally run through the `start` skill, which also checks the machine and the environment first.
+
 Ask the user for: project name, tenant and account, environment name and URL, solution name, publisher prefix, and where the backlog lives. Then create:
 
 ```
